@@ -200,7 +200,7 @@ Some recovery cases need support for a wallet, storage layout, or KDF variant th
 - Process: contact first — the target format is normally verified from a `--dump` export **before** any payment, so you never pay for something that turns out to be impossible.
 - Deliverable: the feature lands in this open-source tool, so the community benefits too.
 
-Contact via Telegram to discuss your case.
+Contact via [@Kate_lua](https://t.me/Kate_lua) on Telegram to discuss your case.
 
 ## Contact
 
