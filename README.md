@@ -204,7 +204,7 @@ Contact via Telegram to discuss your case.
 
 ## Contact
 
-- **Telegram：@Kate_lua 
+- **Telegram: @Kate_lua**
 - **GitHub Issues:** bug reports, format-support requests (attach a `--dump` export), and feature discussions are all welcome here.
 
 ## Legal notice
