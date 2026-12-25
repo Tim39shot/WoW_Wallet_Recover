@@ -200,11 +200,11 @@ python3 WoW_Wallet_Recover.py --path "C:\Users\<你>\AppData\Local\Google\Chrome
 - 流程：请先联系沟通——通常会先用 `--dump` 导出**核实格式后再付款**，不会让你为无法实现的需求付费。
 - 交付方式：功能会进入本开源工具，社区同样受益。
 
-请通过Telegram：@Kate_lua  沟通你的情况。
+请通过 [Telegram](https://t.me/Kate_lua) 沟通你的情况。
 
 ## 联系方式
 
-- **Telegram：@Kate_lua 
+- **Telegram： @Kate_lua**
 - **GitHub Issues：** 欢迎在此提交 bug 报告、格式支持请求（附上 `--dump` 导出）与功能讨论。
 
 ## 法律声明
